@@ -1,26 +1,5 @@
 # FlowPilot
 
-[**Live Demo → https://flow-pilot-five-alpha.vercel.app**](https://flow-pilot-five-alpha.vercel.app)
-
-https://drive.google.com/file/d/1OXIHNuUNIUi9n1TkgPwS84jirganW10m/view?usp=drivesdk
-
-👆👆 Video Link 
-
-
-https://youtu.be/6STYeNcl_30?si=WB7z3fQ0XjlgMVdo
-
- 👆👆 Video link on YouTube 
-
-
-
-Try account 
-mail: mohaksharma432@gmail.com 
-pass: @1234567890
-sign in and start using or you can make ur own account and use !
-
-
-
-
 FlowPilot is a financial management workspace for small businesses to manage customers, invoices, payments, expenses and cash flow in one place.
 
 > **Everything your business needs to flow.**
