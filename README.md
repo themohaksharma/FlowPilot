@@ -108,3 +108,6 @@ public/                Static public assets
 
 Build with `npm run build` and publish `dist/` from a static host. Set the two Vite environment variables in the host’s build environment, configure client-side route fallback to `/index.html`, and add the deployed `/login` and `/onboarding` URLs to the Supabase Auth redirect allowlist. This repository does not configure a hosting provider.
 
+trial account :
+mohaksharma432@gmail.com
+pass : @1234567890
